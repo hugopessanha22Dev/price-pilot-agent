@@ -12,21 +12,22 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import 'dotenv/config';
 import { hybridSearch, loadLocalChunks } from '../src/rag/search.js';
+import { closePool } from '../src/rag/db.js';
+import { LEGACY_AS_OF } from './constants.js';
 import { scanUserInput } from '../src/guardrails/input.js';
 import { scanAnswer } from '../src/guardrails/answer.js';
 import { filterHitsForAudience } from '../src/guardrails/acl.js';
-import { meanRecall, recallAtK, RECALL_GATE } from './metrics.js';
+import {
+  meanRecall,
+  reciprocalRank,
+  recallAtK,
+  RECALL_GATE,
+} from './metrics.js';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const CASES_PATH = path.join(__dirname, 'golden', 'cases.json');
 const GENERATED_CASES_PATH = path.join(__dirname, 'golden', 'cases.generated.json');
 
-/**
- * Hand-written cases target the seed corpus, whose prices were valid in early
- * November 2026. They run "as of" that date so the validity filter keeps them
- * meaningful. Generated cases carry their own as_of.
- */
-export const LEGACY_AS_OF = '2026-11-10';
 
 /** Recall gate for the generated (harder, ~500 chunk) suite. */
 export const GENERATED_RECALL_GATE = 0.7;
@@ -113,11 +114,6 @@ async function runRetrievalGate(cases, { k = 5, gate = RECALL_GATE } = {}) {
     gate,
     misses: perQuery.filter((r) => r.recall < 1).map((r) => r.id),
   };
-}
-
-function reciprocalRank(retrieved, relevant) {
-  const idx = retrieved.findIndex((id) => relevant.includes(id));
-  return idx === -1 ? 0 : 1 / (idx + 1);
 }
 
 /**
@@ -282,6 +278,7 @@ async function main() {
   console.log(`\neval:ci → ${pass ? 'PASS' : 'FAIL'}`);
 
   if (!pass) process.exitCode = 2;
+  await closePool();
 }
 
 main().catch((err) => {

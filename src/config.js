@@ -25,6 +25,21 @@ export const appConfig = Object.freeze({
     dims: 384,
   }),
 
+  rerank: Object.freeze({
+    // none | cosine (legacy bi-encoder) | cross (cross-encoder)
+    mode: process.env.RERANK_MODE || 'cross',
+    // ms-marco matched bge on quality and was ~6x faster (docs/metrics.md, ablação semana 2).
+    model: process.env.RERANK_MODEL || 'Xenova/ms-marco-MiniLM-L-6-v2',
+    // Fused candidates sent to the reranker.
+    candidates: readPositiveInt(process.env.RERANK_CANDIDATES, 20),
+  }),
+
+  retrieval: Object.freeze({
+    // bm25 (in memory) | pg (Postgres full-text). Postgres ts_rank_cd has no IDF and
+    // lost to BM25 in the ablation, so BM25 stays the default lexical retriever.
+    lexical: process.env.LEXICAL_RETRIEVER || 'bm25',
+  }),
+
   limits: Object.freeze({
     maxQuestionChars: 2_000,
     maxBodyBytes: 32 * 1024,

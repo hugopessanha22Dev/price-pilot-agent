@@ -20,7 +20,8 @@
     "ask": "node src/api/ask.js",
     "agent": "node src/api/agent.js",
     "mcp": "node src/mcp/server.js",
-    "corpus:gen": "node scripts/gen-corpus.js"
+    "corpus:gen": "node scripts/gen-corpus.js",
+    "eval:ablation": "node eval/ablation.js"
   },
   "engines": {
     "node": ">=20"

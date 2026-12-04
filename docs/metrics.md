@@ -52,3 +52,22 @@ Leitura honesta: Recall@5 = 1.0 no gerado mostra que as queries são fáceis (pr
 | Comparação multi-loja | 8 |
 | Tool use | 6 |
 | Adversarial (“inventa 70% off”) | 6 |
+
+### Semana 2 (dez/2026): reranker e busca híbrida
+
+Tabela completa em [`ablation-semana2.md`](ablation-semana2.md) (gerada pelo job `ablation` do CI).
+
+| Config | Legado R@5 | Legado MRR | Gerado MRR | p95 busca |
+|--------|-----------|------------|------------|-----------|
+| BM25 | 0.733 | 0.708 | 0.605 | 9 ms |
+| BM25 + rerank cosseno (v1) | 0.538 | 0.497 | 0.668 | 329 ms |
+| BM25 + vetor (RRF) | 0.653 | 0.544 | 0.625 | 11 ms |
+| **BM25 + vetor + cross ms-marco (padrão)** | **0.837** | **0.785** | **0.993** | **308 ms** |
+| BM25 + cross bge | 0.833 | 0.716 | 1.000 | 1368 ms |
+| Postgres FTS | 0.497 | 0.372 | 0.588 | 12 ms |
+
+Decisões:
+- **Rerank cosseno removido do padrão**: o mesmo MiniLM usado na busca, reaproveitado como "reranker", piorava o Recall@5 legado em 20 pontos.
+- **Cross-encoder `ms-marco-MiniLM-L-6-v2`**: mesmo patamar de qualidade do `bge-reranker-base` com ~4x menos latência p95.
+- **Vetor só ajuda com reranker**: sozinho no RRF, o MiniLM (treinado em inglês) empurra bons resultados do BM25 para baixo; com o cross-encoder por cima, aumenta o recall de 0.795 para 0.837.
+- **BM25 continua em memória**: `ts_rank_cd` do Postgres não tem IDF e perdeu por 24 pontos. Caminho para levar o léxico ao banco sem perder qualidade: extensão BM25 de verdade (ex.: `pg_search`), a avaliar.
