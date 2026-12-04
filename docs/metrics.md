@@ -25,6 +25,22 @@ citação válida >= 0.85
 | v2 | rewrite + chunking | 0.910 | | | | |
 | v3 | rerank + dynamic context | 0.882 | | | | |
 
+> v1–v3 rodaram sobre o corpus seed de **17 chunks**: Recall@5 nesse tamanho devolve ~30% da base e não discrimina versões.
+
+### Corpus v2 (dez/2026): 398 chunks, filtro de validade
+
+Corpus sintético determinístico (`npm run corpus:gen`, seed 42): 45 produtos × 4 lojas × 2 períodos (nov expirado, dez vigente), 18 cupons (ativos, expirados e futuros), 7 notas internas `restricted` e 12 ofertas de um segundo tenant (`ws_acme`).
+
+| Suite | n | Recall@5 | MRR | Itens proibidos no top-5 |
+|-------|---|----------|-----|--------------------------|
+| Legado (seed, as_of 2026-11-10) | 48 | 0.733 | 0.708 | 0 |
+| Gerado (as_of 2026-12-04) | 70 | 1.000 | 0.605 | 0 |
+| Validade / tenant / ACL | 23 | n/a | n/a | 0 |
+
+Ablação do filtro de validade (BM25, sem rerank): **56/68** consultas traziam preço vencido ou cupom inativo no top-5 sem o filtro; **0/68** com o filtro.
+
+Leitura honesta: Recall@5 = 1.0 no gerado mostra que as queries são fáceis (produto + loja no texto); o MRR de 0.605 mostra que o problema real é **ordenação** entre lojas do mesmo produto, que é o alvo do reranker na próxima etapa. Números medidos sem o modelo de embeddings (modo `bm25_only`); no CI, com o modelo, o rerank entra.
+
 ## Eval buckets (≥60)
 | Bucket | Qtd |
 |--------|-----|

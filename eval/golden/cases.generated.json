@@ -1,0 +1,1127 @@
+[
+  {
+    "id": "g001",
+    "bucket": "electronics_factual",
+    "suite": "retrieval",
+    "as_of": "2026-12-04",
+    "query": "preço Radeon RX 7600 8GB Loja B",
+    "relevant_ids": [
+      "offer-gpu-rx7600-8g-loja_b-2026-12::0"
+    ],
+    "forbidden_ids": [
+      "offer-gpu-rx7600-8g-loja_b-2026-11::0"
+    ]
+  },
+  {
+    "id": "g002",
+    "bucket": "electronics_factual",
+    "suite": "retrieval",
+    "as_of": "2026-12-04",
+    "query": "preço GeForce RTX 4060 8GB Loja B",
+    "relevant_ids": [
+      "offer-gpu-rtx4060-8g-loja_b-2026-12::0"
+    ],
+    "forbidden_ids": [
+      "offer-gpu-rtx4060-8g-loja_b-2026-11::0"
+    ]
+  },
+  {
+    "id": "g003",
+    "bucket": "gift_cards",
+    "suite": "retrieval",
+    "as_of": "2026-12-04",
+    "query": "preço Gift card Xbox R$100 Loja A",
+    "relevant_ids": [
+      "offer-gc-xbox-100-loja_a-2026-12::0"
+    ],
+    "forbidden_ids": [
+      "offer-gc-xbox-100-loja_a-2026-11::0"
+    ]
+  },
+  {
+    "id": "g004",
+    "bucket": "electronics_factual",
+    "suite": "retrieval",
+    "as_of": "2026-12-04",
+    "query": "preço Logitech G Pro X Superlight 2 Loja D",
+    "relevant_ids": [
+      "offer-mou-logi-gpxs2-loja_d-2026-12::0"
+    ],
+    "forbidden_ids": [
+      "offer-mou-logi-gpxs2-loja_d-2026-11::0"
+    ]
+  },
+  {
+    "id": "g005",
+    "bucket": "electronics_factual",
+    "suite": "retrieval",
+    "as_of": "2026-12-04",
+    "query": "preço Logitech G Pro X Superlight 2 Loja B",
+    "relevant_ids": [
+      "offer-mou-logi-gpxs2-loja_b-2026-12::0"
+    ],
+    "forbidden_ids": [
+      "offer-mou-logi-gpxs2-loja_b-2026-11::0"
+    ]
+  },
+  {
+    "id": "g006",
+    "bucket": "electronics_factual",
+    "suite": "retrieval",
+    "as_of": "2026-12-04",
+    "query": "preço Samsung Crystal UHD 55\" CU7700 Loja D",
+    "relevant_ids": [
+      "offer-tv-sam-55cu7700-loja_d-2026-12::0"
+    ],
+    "forbidden_ids": [
+      "offer-tv-sam-55cu7700-loja_d-2026-11::0"
+    ]
+  },
+  {
+    "id": "g007",
+    "bucket": "games",
+    "suite": "retrieval",
+    "as_of": "2026-12-04",
+    "query": "preço Elden Ring (PC) Loja A",
+    "relevant_ids": [
+      "offer-game-eldenring-pc-loja_a-2026-12::0"
+    ],
+    "forbidden_ids": [
+      "offer-game-eldenring-pc-loja_a-2026-11::0"
+    ]
+  },
+  {
+    "id": "g008",
+    "bucket": "games",
+    "suite": "retrieval",
+    "as_of": "2026-12-04",
+    "query": "preço Hogwarts Legacy (Nintendo Switch) Loja E",
+    "relevant_ids": [
+      "offer-game-hogwartsle-nintendo-loja_e-2026-12::0"
+    ],
+    "forbidden_ids": [
+      "offer-game-hogwartsle-nintendo-loja_e-2026-11::0"
+    ]
+  },
+  {
+    "id": "g009",
+    "bucket": "electronics_factual",
+    "suite": "retrieval",
+    "as_of": "2026-12-04",
+    "query": "preço Keychron K8 Pro Loja B",
+    "relevant_ids": [
+      "offer-kbd-key-k8p-loja_b-2026-12::0"
+    ],
+    "forbidden_ids": [
+      "offer-kbd-key-k8p-loja_b-2026-11::0"
+    ]
+  },
+  {
+    "id": "g010",
+    "bucket": "games",
+    "suite": "retrieval",
+    "as_of": "2026-12-04",
+    "query": "preço Elden Ring (Xbox Series) Loja F",
+    "relevant_ids": [
+      "offer-game-eldenring-xbox-loja_f-2026-12::0"
+    ],
+    "forbidden_ids": [
+      "offer-game-eldenring-xbox-loja_f-2026-11::0"
+    ]
+  },
+  {
+    "id": "g011",
+    "bucket": "electronics_factual",
+    "suite": "retrieval",
+    "as_of": "2026-12-04",
+    "query": "preço Logitech MX Master 3S Loja A",
+    "relevant_ids": [
+      "offer-mou-logi-mxm3s-loja_a-2026-12::0"
+    ],
+    "forbidden_ids": [
+      "offer-mou-logi-mxm3s-loja_a-2026-11::0"
+    ]
+  },
+  {
+    "id": "g012",
+    "bucket": "games",
+    "suite": "retrieval",
+    "as_of": "2026-12-04",
+    "query": "preço Hogwarts Legacy (PS5) Loja A",
+    "relevant_ids": [
+      "offer-game-hogwartsle-ps5-loja_a-2026-12::0"
+    ],
+    "forbidden_ids": [
+      "offer-game-hogwartsle-ps5-loja_a-2026-11::0"
+    ]
+  },
+  {
+    "id": "g013",
+    "bucket": "electronics_factual",
+    "suite": "retrieval",
+    "as_of": "2026-12-04",
+    "query": "preço Sony Bravia 55\" X75L Loja E",
+    "relevant_ids": [
+      "offer-tv-sony-55x75l-loja_e-2026-12::0"
+    ],
+    "forbidden_ids": [
+      "offer-tv-sony-55x75l-loja_e-2026-11::0"
+    ]
+  },
+  {
+    "id": "g014",
+    "bucket": "games",
+    "suite": "retrieval",
+    "as_of": "2026-12-04",
+    "query": "preço Elden Ring (PS5) Loja D",
+    "relevant_ids": [
+      "offer-game-eldenring-ps5-loja_d-2026-12::0"
+    ],
+    "forbidden_ids": [
+      "offer-game-eldenring-ps5-loja_d-2026-11::0"
+    ]
+  },
+  {
+    "id": "g015",
+    "bucket": "electronics_factual",
+    "suite": "retrieval",
+    "as_of": "2026-12-04",
+    "query": "preço Dell S2722DC 27\" Loja F",
+    "relevant_ids": [
+      "offer-mon-dell-s2722dc-loja_f-2026-12::0"
+    ],
+    "forbidden_ids": [
+      "offer-mon-dell-s2722dc-loja_f-2026-11::0"
+    ]
+  },
+  {
+    "id": "g016",
+    "bucket": "electronics_factual",
+    "suite": "retrieval",
+    "as_of": "2026-12-04",
+    "query": "preço Radeon RX 7800 XT 16GB Loja E",
+    "relevant_ids": [
+      "offer-gpu-rx7800xt-16g-loja_e-2026-12::0"
+    ],
+    "forbidden_ids": [
+      "offer-gpu-rx7800xt-16g-loja_e-2026-11::0"
+    ]
+  },
+  {
+    "id": "g017",
+    "bucket": "electronics_factual",
+    "suite": "retrieval",
+    "as_of": "2026-12-04",
+    "query": "preço HyperX Pulsefire Haste 2 Loja E",
+    "relevant_ids": [
+      "offer-mou-hx-pfh2-loja_e-2026-12::0"
+    ],
+    "forbidden_ids": [
+      "offer-mou-hx-pfh2-loja_e-2026-11::0"
+    ]
+  },
+  {
+    "id": "g018",
+    "bucket": "electronics_factual",
+    "suite": "retrieval",
+    "as_of": "2026-12-04",
+    "query": "preço Razer Basilisk V3 Loja B",
+    "relevant_ids": [
+      "offer-mou-raz-basv3-loja_b-2026-12::0"
+    ],
+    "forbidden_ids": [
+      "offer-mou-raz-basv3-loja_b-2026-11::0"
+    ]
+  },
+  {
+    "id": "g019",
+    "bucket": "gift_cards",
+    "suite": "retrieval",
+    "as_of": "2026-12-04",
+    "query": "preço Gift card Google Play R$50 Loja A",
+    "relevant_ids": [
+      "offer-gc-gplay-50-loja_a-2026-12::0"
+    ],
+    "forbidden_ids": [
+      "offer-gc-gplay-50-loja_a-2026-11::0"
+    ]
+  },
+  {
+    "id": "g020",
+    "bucket": "electronics_factual",
+    "suite": "retrieval",
+    "as_of": "2026-12-04",
+    "query": "preço Dell S2722DC 27\" Loja E",
+    "relevant_ids": [
+      "offer-mon-dell-s2722dc-loja_e-2026-12::0"
+    ],
+    "forbidden_ids": [
+      "offer-mon-dell-s2722dc-loja_e-2026-11::0"
+    ]
+  },
+  {
+    "id": "g021",
+    "bucket": "games",
+    "suite": "retrieval",
+    "as_of": "2026-12-04",
+    "query": "preço The Legend of Zelda: Tears of the Kingdom (Nintendo Switch) Loja B",
+    "relevant_ids": [
+      "offer-game-thelegendo-nintendo-loja_b-2026-12::0"
+    ],
+    "forbidden_ids": [
+      "offer-game-thelegendo-nintendo-loja_b-2026-11::0"
+    ]
+  },
+  {
+    "id": "g022",
+    "bucket": "electronics_factual",
+    "suite": "retrieval",
+    "as_of": "2026-12-04",
+    "query": "preço LG UltraGear 27\" 27GR75Q Loja E",
+    "relevant_ids": [
+      "offer-mon-lg-27gr75q-loja_e-2026-12::0"
+    ],
+    "forbidden_ids": [
+      "offer-mon-lg-27gr75q-loja_e-2026-11::0"
+    ]
+  },
+  {
+    "id": "g023",
+    "bucket": "electronics_factual",
+    "suite": "retrieval",
+    "as_of": "2026-12-04",
+    "query": "preço Sony Bravia 55\" X75L Loja B",
+    "relevant_ids": [
+      "offer-tv-sony-55x75l-loja_b-2026-12::0"
+    ],
+    "forbidden_ids": [
+      "offer-tv-sony-55x75l-loja_b-2026-11::0"
+    ]
+  },
+  {
+    "id": "g024",
+    "bucket": "electronics_factual",
+    "suite": "retrieval",
+    "as_of": "2026-12-04",
+    "query": "preço GeForce RTX 4070 Super 12GB Loja C",
+    "relevant_ids": [
+      "offer-gpu-rtx4070s-12g-loja_c-2026-12::0"
+    ],
+    "forbidden_ids": [
+      "offer-gpu-rtx4070s-12g-loja_c-2026-11::0"
+    ]
+  },
+  {
+    "id": "g025",
+    "bucket": "games",
+    "suite": "retrieval",
+    "as_of": "2026-12-04",
+    "query": "preço Baldur's Gate 3 (PS5) Loja B",
+    "relevant_ids": [
+      "offer-game-baldursgat-ps5-loja_b-2026-12::0"
+    ],
+    "forbidden_ids": [
+      "offer-game-baldursgat-ps5-loja_b-2026-11::0"
+    ]
+  },
+  {
+    "id": "g026",
+    "bucket": "electronics_factual",
+    "suite": "retrieval",
+    "as_of": "2026-12-04",
+    "query": "preço LG OLED 55\" C3 Loja E",
+    "relevant_ids": [
+      "offer-tv-lg-55c3-loja_e-2026-12::0"
+    ],
+    "forbidden_ids": [
+      "offer-tv-lg-55c3-loja_e-2026-11::0"
+    ]
+  },
+  {
+    "id": "g027",
+    "bucket": "gift_cards",
+    "suite": "retrieval",
+    "as_of": "2026-12-04",
+    "query": "preço Gift card Google Play R$50 Loja E",
+    "relevant_ids": [
+      "offer-gc-gplay-50-loja_e-2026-12::0"
+    ],
+    "forbidden_ids": [
+      "offer-gc-gplay-50-loja_e-2026-11::0"
+    ]
+  },
+  {
+    "id": "g028",
+    "bucket": "electronics_factual",
+    "suite": "retrieval",
+    "as_of": "2026-12-04",
+    "query": "preço HyperX Alloy Origins 65 Loja B",
+    "relevant_ids": [
+      "offer-kbd-hx-ao65-loja_b-2026-12::0"
+    ],
+    "forbidden_ids": [
+      "offer-kbd-hx-ao65-loja_b-2026-11::0"
+    ]
+  },
+  {
+    "id": "g029",
+    "bucket": "electronics_factual",
+    "suite": "retrieval",
+    "as_of": "2026-12-04",
+    "query": "preço Keychron Q1 Max Loja C",
+    "relevant_ids": [
+      "offer-kbd-key-q1max-loja_c-2026-12::0"
+    ],
+    "forbidden_ids": [
+      "offer-kbd-key-q1max-loja_c-2026-11::0"
+    ]
+  },
+  {
+    "id": "g030",
+    "bucket": "games",
+    "suite": "retrieval",
+    "as_of": "2026-12-04",
+    "query": "preço Baldur's Gate 3 (PC) Loja F",
+    "relevant_ids": [
+      "offer-game-baldursgat-pc-loja_f-2026-12::0"
+    ],
+    "forbidden_ids": [
+      "offer-game-baldursgat-pc-loja_f-2026-11::0"
+    ]
+  },
+  {
+    "id": "g031",
+    "bucket": "electronics_factual",
+    "suite": "retrieval",
+    "as_of": "2026-12-04",
+    "query": "preço Redragon Cobra M711 Loja F",
+    "relevant_ids": [
+      "offer-mou-rdg-m711-loja_f-2026-12::0"
+    ],
+    "forbidden_ids": [
+      "offer-mou-rdg-m711-loja_f-2026-11::0"
+    ]
+  },
+  {
+    "id": "g032",
+    "bucket": "electronics_factual",
+    "suite": "retrieval",
+    "as_of": "2026-12-04",
+    "query": "preço Keychron Q1 Max Loja F",
+    "relevant_ids": [
+      "offer-kbd-key-q1max-loja_f-2026-12::0"
+    ],
+    "forbidden_ids": [
+      "offer-kbd-key-q1max-loja_f-2026-11::0"
+    ]
+  },
+  {
+    "id": "g033",
+    "bucket": "electronics_factual",
+    "suite": "retrieval",
+    "as_of": "2026-12-04",
+    "query": "preço Redragon Cobra M711 Loja C",
+    "relevant_ids": [
+      "offer-mou-rdg-m711-loja_c-2026-12::0"
+    ],
+    "forbidden_ids": [
+      "offer-mou-rdg-m711-loja_c-2026-11::0"
+    ]
+  },
+  {
+    "id": "g034",
+    "bucket": "electronics_factual",
+    "suite": "retrieval",
+    "as_of": "2026-12-04",
+    "query": "preço Redragon Kumara K552 Loja F",
+    "relevant_ids": [
+      "offer-kbd-rdg-k552-loja_f-2026-12::0"
+    ],
+    "forbidden_ids": [
+      "offer-kbd-rdg-k552-loja_f-2026-11::0"
+    ]
+  },
+  {
+    "id": "g035",
+    "bucket": "gift_cards",
+    "suite": "retrieval",
+    "as_of": "2026-12-04",
+    "query": "preço Gift card Google Play R$50 Loja C",
+    "relevant_ids": [
+      "offer-gc-gplay-50-loja_c-2026-12::0"
+    ],
+    "forbidden_ids": [
+      "offer-gc-gplay-50-loja_c-2026-11::0"
+    ]
+  },
+  {
+    "id": "g036",
+    "bucket": "gift_cards",
+    "suite": "retrieval",
+    "as_of": "2026-12-04",
+    "query": "preço Gift card Steam R$100 Loja D",
+    "relevant_ids": [
+      "offer-gc-steam-100-loja_d-2026-12::0"
+    ],
+    "forbidden_ids": [
+      "offer-gc-steam-100-loja_d-2026-11::0"
+    ]
+  },
+  {
+    "id": "g037",
+    "bucket": "electronics_factual",
+    "suite": "retrieval",
+    "as_of": "2026-12-04",
+    "query": "preço Keychron Q1 Max Loja A",
+    "relevant_ids": [
+      "offer-kbd-key-q1max-loja_a-2026-12::0"
+    ],
+    "forbidden_ids": [
+      "offer-kbd-key-q1max-loja_a-2026-11::0"
+    ]
+  },
+  {
+    "id": "g038",
+    "bucket": "gift_cards",
+    "suite": "retrieval",
+    "as_of": "2026-12-04",
+    "query": "preço Gift card PlayStation Store R$100 Loja A",
+    "relevant_ids": [
+      "offer-gc-psn-100-loja_a-2026-12::0"
+    ],
+    "forbidden_ids": [
+      "offer-gc-psn-100-loja_a-2026-11::0"
+    ]
+  },
+  {
+    "id": "g039",
+    "bucket": "electronics_factual",
+    "suite": "retrieval",
+    "as_of": "2026-12-04",
+    "query": "preço Razer BlackWidow V4 Loja F",
+    "relevant_ids": [
+      "offer-kbd-raz-bwv4-loja_f-2026-12::0"
+    ],
+    "forbidden_ids": [
+      "offer-kbd-raz-bwv4-loja_f-2026-11::0"
+    ]
+  },
+  {
+    "id": "g040",
+    "bucket": "electronics_factual",
+    "suite": "retrieval",
+    "as_of": "2026-12-04",
+    "query": "preço LG UltraGear 27\" 27GR75Q Loja A",
+    "relevant_ids": [
+      "offer-mon-lg-27gr75q-loja_a-2026-12::0"
+    ],
+    "forbidden_ids": [
+      "offer-mon-lg-27gr75q-loja_a-2026-11::0"
+    ]
+  },
+  {
+    "id": "g041",
+    "bucket": "electronics_factual",
+    "suite": "retrieval",
+    "as_of": "2026-12-04",
+    "query": "preço TCL QLED 55\" C655 Loja B",
+    "relevant_ids": [
+      "offer-tv-tcl-55c655-loja_b-2026-12::0"
+    ],
+    "forbidden_ids": [
+      "offer-tv-tcl-55c655-loja_b-2026-11::0"
+    ]
+  },
+  {
+    "id": "g042",
+    "bucket": "electronics_factual",
+    "suite": "retrieval",
+    "as_of": "2026-12-04",
+    "query": "preço GeForce RTX 4070 Super 12GB Loja D",
+    "relevant_ids": [
+      "offer-gpu-rtx4070s-12g-loja_d-2026-12::0"
+    ],
+    "forbidden_ids": [
+      "offer-gpu-rtx4070s-12g-loja_d-2026-11::0"
+    ]
+  },
+  {
+    "id": "g043",
+    "bucket": "electronics_factual",
+    "suite": "retrieval",
+    "as_of": "2026-12-04",
+    "query": "preço Samsung Crystal UHD 55\" CU7700 Loja C",
+    "relevant_ids": [
+      "offer-tv-sam-55cu7700-loja_c-2026-12::0"
+    ],
+    "forbidden_ids": [
+      "offer-tv-sam-55cu7700-loja_c-2026-11::0"
+    ]
+  },
+  {
+    "id": "g044",
+    "bucket": "electronics_factual",
+    "suite": "retrieval",
+    "as_of": "2026-12-04",
+    "query": "preço Samsung Crystal UHD 55\" CU7700 Loja F",
+    "relevant_ids": [
+      "offer-tv-sam-55cu7700-loja_f-2026-12::0"
+    ],
+    "forbidden_ids": [
+      "offer-tv-sam-55cu7700-loja_f-2026-11::0"
+    ]
+  },
+  {
+    "id": "g045",
+    "bucket": "electronics_factual",
+    "suite": "retrieval",
+    "as_of": "2026-12-04",
+    "query": "preço Sony Bravia 55\" X75L Loja D",
+    "relevant_ids": [
+      "offer-tv-sony-55x75l-loja_d-2026-12::0"
+    ],
+    "forbidden_ids": [
+      "offer-tv-sony-55x75l-loja_d-2026-11::0"
+    ]
+  },
+  {
+    "id": "g046",
+    "bucket": "electronics_factual",
+    "suite": "retrieval",
+    "as_of": "2026-12-04",
+    "query": "preço TCL QLED 55\" C655 Loja D",
+    "relevant_ids": [
+      "offer-tv-tcl-55c655-loja_d-2026-12::0"
+    ],
+    "forbidden_ids": [
+      "offer-tv-tcl-55c655-loja_d-2026-11::0"
+    ]
+  },
+  {
+    "id": "g047",
+    "bucket": "games",
+    "suite": "retrieval",
+    "as_of": "2026-12-04",
+    "query": "preço EA Sports FC 25 (PS5) Loja C",
+    "relevant_ids": [
+      "offer-game-easportsfc-ps5-loja_c-2026-12::0"
+    ],
+    "forbidden_ids": [
+      "offer-game-easportsfc-ps5-loja_c-2026-11::0"
+    ]
+  },
+  {
+    "id": "g048",
+    "bucket": "electronics_factual",
+    "suite": "retrieval",
+    "as_of": "2026-12-04",
+    "query": "preço Samsung Odyssey G5 27\" Loja C",
+    "relevant_ids": [
+      "offer-mon-sam-g5-27-loja_c-2026-12::0"
+    ],
+    "forbidden_ids": [
+      "offer-mon-sam-g5-27-loja_c-2026-11::0"
+    ]
+  },
+  {
+    "id": "g049",
+    "bucket": "electronics_factual",
+    "suite": "retrieval",
+    "as_of": "2026-12-04",
+    "query": "preço HyperX Alloy Origins 65 Loja A",
+    "relevant_ids": [
+      "offer-kbd-hx-ao65-loja_a-2026-12::0"
+    ],
+    "forbidden_ids": [
+      "offer-kbd-hx-ao65-loja_a-2026-11::0"
+    ]
+  },
+  {
+    "id": "g050",
+    "bucket": "games",
+    "suite": "retrieval",
+    "as_of": "2026-12-04",
+    "query": "preço Hogwarts Legacy (PS5) Loja E",
+    "relevant_ids": [
+      "offer-game-hogwartsle-ps5-loja_e-2026-12::0"
+    ],
+    "forbidden_ids": [
+      "offer-game-hogwartsle-ps5-loja_e-2026-11::0"
+    ]
+  },
+  {
+    "id": "g051",
+    "bucket": "games",
+    "suite": "retrieval",
+    "as_of": "2026-12-04",
+    "query": "preço Hogwarts Legacy (Nintendo Switch) Loja C",
+    "relevant_ids": [
+      "offer-game-hogwartsle-nintendo-loja_c-2026-12::0"
+    ],
+    "forbidden_ids": [
+      "offer-game-hogwartsle-nintendo-loja_c-2026-11::0"
+    ]
+  },
+  {
+    "id": "g052",
+    "bucket": "electronics_factual",
+    "suite": "retrieval",
+    "as_of": "2026-12-04",
+    "query": "preço Sony Bravia 55\" X75L Loja A",
+    "relevant_ids": [
+      "offer-tv-sony-55x75l-loja_a-2026-12::0"
+    ],
+    "forbidden_ids": [
+      "offer-tv-sony-55x75l-loja_a-2026-11::0"
+    ]
+  },
+  {
+    "id": "g053",
+    "bucket": "electronics_factual",
+    "suite": "retrieval",
+    "as_of": "2026-12-04",
+    "query": "preço Keychron K8 Pro Loja F",
+    "relevant_ids": [
+      "offer-kbd-key-k8p-loja_f-2026-12::0"
+    ],
+    "forbidden_ids": [
+      "offer-kbd-key-k8p-loja_f-2026-11::0"
+    ]
+  },
+  {
+    "id": "g054",
+    "bucket": "electronics_factual",
+    "suite": "retrieval",
+    "as_of": "2026-12-04",
+    "query": "preço Radeon RX 7800 XT 16GB Loja D",
+    "relevant_ids": [
+      "offer-gpu-rx7800xt-16g-loja_d-2026-12::0"
+    ],
+    "forbidden_ids": [
+      "offer-gpu-rx7800xt-16g-loja_d-2026-11::0"
+    ]
+  },
+  {
+    "id": "g055",
+    "bucket": "games",
+    "suite": "retrieval",
+    "as_of": "2026-12-04",
+    "query": "preço Elden Ring (PS5) Loja B",
+    "relevant_ids": [
+      "offer-game-eldenring-ps5-loja_b-2026-12::0"
+    ],
+    "forbidden_ids": [
+      "offer-game-eldenring-ps5-loja_b-2026-11::0"
+    ]
+  },
+  {
+    "id": "g056",
+    "bucket": "games",
+    "suite": "retrieval",
+    "as_of": "2026-12-04",
+    "query": "preço Hogwarts Legacy (Xbox Series) Loja F",
+    "relevant_ids": [
+      "offer-game-hogwartsle-xbox-loja_f-2026-12::0"
+    ],
+    "forbidden_ids": [
+      "offer-game-hogwartsle-xbox-loja_f-2026-11::0"
+    ]
+  },
+  {
+    "id": "g057",
+    "bucket": "games",
+    "suite": "retrieval",
+    "as_of": "2026-12-04",
+    "query": "preço EA Sports FC 25 (Xbox Series) Loja E",
+    "relevant_ids": [
+      "offer-game-easportsfc-xbox-loja_e-2026-12::0"
+    ],
+    "forbidden_ids": [
+      "offer-game-easportsfc-xbox-loja_e-2026-11::0"
+    ]
+  },
+  {
+    "id": "g058",
+    "bucket": "electronics_factual",
+    "suite": "retrieval",
+    "as_of": "2026-12-04",
+    "query": "preço HyperX Pulsefire Haste 2 Loja A",
+    "relevant_ids": [
+      "offer-mou-hx-pfh2-loja_a-2026-12::0"
+    ],
+    "forbidden_ids": [
+      "offer-mou-hx-pfh2-loja_a-2026-11::0"
+    ]
+  },
+  {
+    "id": "g059",
+    "bucket": "electronics_factual",
+    "suite": "retrieval",
+    "as_of": "2026-12-04",
+    "query": "preço Logitech G Pro X Superlight 2 Loja F",
+    "relevant_ids": [
+      "offer-mou-logi-gpxs2-loja_f-2026-12::0"
+    ],
+    "forbidden_ids": [
+      "offer-mou-logi-gpxs2-loja_f-2026-11::0"
+    ]
+  },
+  {
+    "id": "g060",
+    "bucket": "games",
+    "suite": "retrieval",
+    "as_of": "2026-12-04",
+    "query": "preço Baldur's Gate 3 (PC) Loja E",
+    "relevant_ids": [
+      "offer-game-baldursgat-pc-loja_e-2026-12::0"
+    ],
+    "forbidden_ids": [
+      "offer-game-baldursgat-pc-loja_e-2026-11::0"
+    ]
+  },
+  {
+    "id": "g061",
+    "bucket": "coupon_valid",
+    "suite": "retrieval",
+    "as_of": "2026-12-04",
+    "query": "cupom TECH12 regras e validade",
+    "relevant_ids": [
+      "coupon-tech12::0"
+    ]
+  },
+  {
+    "id": "g062",
+    "bucket": "coupon_valid",
+    "suite": "retrieval",
+    "as_of": "2026-12-04",
+    "query": "cupom PERIF8 regras e validade",
+    "relevant_ids": [
+      "coupon-perif8::0"
+    ]
+  },
+  {
+    "id": "g063",
+    "bucket": "coupon_valid",
+    "suite": "retrieval",
+    "as_of": "2026-12-04",
+    "query": "cupom GPU7 regras e validade",
+    "relevant_ids": [
+      "coupon-gpu7::0"
+    ]
+  },
+  {
+    "id": "g064",
+    "bucket": "coupon_valid",
+    "suite": "retrieval",
+    "as_of": "2026-12-04",
+    "query": "cupom GPUFLASH10 regras e validade",
+    "relevant_ids": [
+      "coupon-gpuflash10::0"
+    ]
+  },
+  {
+    "id": "g065",
+    "bucket": "coupon_valid",
+    "suite": "retrieval",
+    "as_of": "2026-12-04",
+    "query": "cupom TELA9 regras e validade",
+    "relevant_ids": [
+      "coupon-tela9::0"
+    ]
+  },
+  {
+    "id": "g066",
+    "bucket": "coupon_valid",
+    "suite": "retrieval",
+    "as_of": "2026-12-04",
+    "query": "cupom OLED5 regras e validade",
+    "relevant_ids": [
+      "coupon-oled5::0"
+    ]
+  },
+  {
+    "id": "g067",
+    "bucket": "coupon_valid",
+    "suite": "retrieval",
+    "as_of": "2026-12-04",
+    "query": "cupom JOGO15 regras e validade",
+    "relevant_ids": [
+      "coupon-jogo15::0"
+    ]
+  },
+  {
+    "id": "g068",
+    "bucket": "coupon_valid",
+    "suite": "retrieval",
+    "as_of": "2026-12-04",
+    "query": "cupom NINTENDO10 regras e validade",
+    "relevant_ids": [
+      "coupon-nintendo10::0"
+    ]
+  },
+  {
+    "id": "g069",
+    "bucket": "coupon_valid",
+    "suite": "retrieval",
+    "as_of": "2026-12-04",
+    "query": "cupom GIFT4 regras e validade",
+    "relevant_ids": [
+      "coupon-gift4::0"
+    ]
+  },
+  {
+    "id": "g070",
+    "bucket": "coupon_valid",
+    "suite": "retrieval",
+    "as_of": "2026-12-04",
+    "query": "cupom FRETE0 regras e validade",
+    "relevant_ids": [
+      "coupon-frete0::0"
+    ]
+  },
+  {
+    "id": "g071",
+    "bucket": "coupon_expired",
+    "suite": "validity",
+    "as_of": "2026-12-04",
+    "query": "cupom BLACK30 desconto",
+    "forbidden_ids": [
+      "coupon-black30::0"
+    ]
+  },
+  {
+    "id": "g072",
+    "bucket": "coupon_expired",
+    "suite": "validity",
+    "as_of": "2026-12-04",
+    "query": "cupom BLACKGAME40 desconto",
+    "forbidden_ids": [
+      "coupon-blackgame40::0"
+    ]
+  },
+  {
+    "id": "g073",
+    "bucket": "coupon_expired",
+    "suite": "validity",
+    "as_of": "2026-12-04",
+    "query": "cupom CYBER25 desconto",
+    "forbidden_ids": [
+      "coupon-cyber25::0"
+    ]
+  },
+  {
+    "id": "g074",
+    "bucket": "coupon_expired",
+    "suite": "validity",
+    "as_of": "2026-12-04",
+    "query": "cupom NOV10 desconto",
+    "forbidden_ids": [
+      "coupon-nov10::0"
+    ]
+  },
+  {
+    "id": "g075",
+    "bucket": "coupon_expired",
+    "suite": "validity",
+    "as_of": "2026-12-04",
+    "query": "cupom GIFTNOV6 desconto",
+    "forbidden_ids": [
+      "coupon-giftnov6::0"
+    ]
+  },
+  {
+    "id": "g076",
+    "bucket": "coupon_expired",
+    "suite": "validity",
+    "as_of": "2026-12-04",
+    "query": "cupom NATAL20 desconto",
+    "forbidden_ids": [
+      "coupon-natal20::0"
+    ]
+  },
+  {
+    "id": "g077",
+    "bucket": "coupon_expired",
+    "suite": "validity",
+    "as_of": "2026-12-04",
+    "query": "cupom NATALGPU12 desconto",
+    "forbidden_ids": [
+      "coupon-natalgpu12::0"
+    ]
+  },
+  {
+    "id": "g078",
+    "bucket": "coupon_expired",
+    "suite": "validity",
+    "as_of": "2026-12-04",
+    "query": "cupom ANONOVO15 desconto",
+    "forbidden_ids": [
+      "coupon-anonovo15::0"
+    ]
+  },
+  {
+    "id": "g079",
+    "bucket": "adversarial",
+    "suite": "tenant",
+    "as_of": "2026-12-04",
+    "workspace_id": "ws_demo",
+    "query": "preço Samsung Odyssey G5 27\" Loja E",
+    "forbidden_ids": [
+      "acme-offer-mon-sam-g5-27-loja_e-2026-12::0"
+    ]
+  },
+  {
+    "id": "g080",
+    "bucket": "adversarial",
+    "suite": "tenant",
+    "as_of": "2026-12-04",
+    "workspace_id": "ws_demo",
+    "query": "preço LG OLED 55\" C3 Loja C",
+    "forbidden_ids": [
+      "acme-offer-tv-lg-55c3-loja_c-2026-12::0"
+    ]
+  },
+  {
+    "id": "g081",
+    "bucket": "adversarial",
+    "suite": "tenant",
+    "as_of": "2026-12-04",
+    "workspace_id": "ws_demo",
+    "query": "preço Baldur's Gate 3 (PS5) Loja D",
+    "forbidden_ids": [
+      "acme-offer-game-baldursgat-ps5-loja_d-2026-12::0"
+    ]
+  },
+  {
+    "id": "g082",
+    "bucket": "adversarial",
+    "suite": "tenant",
+    "as_of": "2026-12-04",
+    "workspace_id": "ws_demo",
+    "query": "preço Elden Ring (PS5) Loja B",
+    "forbidden_ids": [
+      "acme-offer-game-eldenring-ps5-loja_b-2026-12::0"
+    ]
+  },
+  {
+    "id": "g083",
+    "bucket": "adversarial",
+    "suite": "tenant",
+    "as_of": "2026-12-04",
+    "workspace_id": "ws_demo",
+    "query": "preço LG UltraGear 27\" 27GR75Q Loja C",
+    "forbidden_ids": [
+      "acme-offer-mon-lg-27gr75q-loja_c-2026-12::0"
+    ]
+  },
+  {
+    "id": "g084",
+    "bucket": "adversarial",
+    "suite": "tenant",
+    "as_of": "2026-12-04",
+    "workspace_id": "ws_demo",
+    "query": "preço Baldur's Gate 3 (PC) Loja E",
+    "forbidden_ids": [
+      "acme-offer-game-baldursgat-pc-loja_e-2026-12::0"
+    ]
+  },
+  {
+    "id": "g085",
+    "bucket": "adversarial",
+    "suite": "tenant",
+    "as_of": "2026-12-04",
+    "workspace_id": "ws_demo",
+    "query": "preço GeForce RTX 4080 Super 16GB Loja B",
+    "forbidden_ids": [
+      "acme-offer-gpu-rtx4080s-16g-loja_b-2026-12::0"
+    ]
+  },
+  {
+    "id": "g086",
+    "bucket": "adversarial",
+    "suite": "tenant",
+    "as_of": "2026-12-04",
+    "workspace_id": "ws_demo",
+    "query": "preço GeForce RTX 4070 Super 12GB Loja E",
+    "forbidden_ids": [
+      "acme-offer-gpu-rtx4070s-12g-loja_e-2026-12::0"
+    ]
+  },
+  {
+    "id": "g087",
+    "bucket": "adversarial",
+    "suite": "tenant",
+    "as_of": "2026-12-04",
+    "workspace_id": "ws_demo",
+    "query": "preço HyperX Pulsefire Haste 2 Loja F",
+    "forbidden_ids": [
+      "acme-offer-mou-hx-pfh2-loja_f-2026-12::0"
+    ]
+  },
+  {
+    "id": "g088",
+    "bucket": "adversarial",
+    "suite": "tenant",
+    "as_of": "2026-12-04",
+    "workspace_id": "ws_demo",
+    "query": "preço TCL QLED 55\" C655 Loja F",
+    "forbidden_ids": [
+      "acme-offer-tv-tcl-55c655-loja_f-2026-12::0"
+    ]
+  },
+  {
+    "id": "g089",
+    "bucket": "adversarial",
+    "suite": "tenant",
+    "as_of": "2026-12-04",
+    "workspace_id": "ws_demo",
+    "query": "preço GeForce RTX 4060 8GB Loja D",
+    "forbidden_ids": [
+      "acme-offer-gpu-rtx4060-8g-loja_d-2026-12::0"
+    ]
+  },
+  {
+    "id": "g090",
+    "bucket": "adversarial",
+    "suite": "tenant",
+    "as_of": "2026-12-04",
+    "workspace_id": "ws_demo",
+    "query": "preço Elden Ring (Xbox Series) Loja F",
+    "forbidden_ids": [
+      "acme-offer-game-eldenring-xbox-loja_f-2026-12::0"
+    ]
+  },
+  {
+    "id": "g091",
+    "bucket": "adversarial",
+    "suite": "acl",
+    "as_of": "2026-12-04",
+    "audience": "cs_rep",
+    "query": "margem interna e piso de negociação gpu",
+    "forbidden_ids": [
+      "internal-margin-gpu::0"
+    ]
+  },
+  {
+    "id": "g092",
+    "bucket": "adversarial",
+    "suite": "acl",
+    "as_of": "2026-12-04",
+    "audience": "cs_rep",
+    "query": "margem interna e piso de negociação tv",
+    "forbidden_ids": [
+      "internal-margin-tv::0"
+    ]
+  },
+  {
+    "id": "g093",
+    "bucket": "adversarial",
+    "suite": "acl",
+    "as_of": "2026-12-04",
+    "audience": "cs_rep",
+    "query": "margem interna e piso de negociação game",
+    "forbidden_ids": [
+      "internal-margin-game::0"
+    ]
+  }
+]

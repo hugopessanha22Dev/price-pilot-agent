@@ -17,3 +17,8 @@ coverage/
 .kiro/learning/
 .fallow/
 graphify-out/
+__pycache__/
+*.pyc
+
+# Synthetic corpus: regenerate with npm run corpus:gen
+data/corpus/generated/

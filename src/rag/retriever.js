@@ -13,6 +13,7 @@ export class PricePilotRetriever extends BaseRetriever {
     this.filters = fields.filters ?? {};
     this.workspaceId = fields.workspaceId ?? 'ws_demo';
     this.rerank = fields.rerank !== false;
+    this.asOf = fields.asOf;
     this.lastSearch = null;
   }
 
@@ -22,6 +23,7 @@ export class PricePilotRetriever extends BaseRetriever {
       filters: this.filters,
       workspaceId: this.workspaceId,
       rerank: this.rerank,
+      asOf: this.asOf,
     });
     this.lastSearch = search;
     return (search.hits || []).map((hit) => new Document({

@@ -24,8 +24,28 @@ const DocMetaSchema = z.object({
   source_uri: z.string().optional(),
 });
 
+const GENERATED_DIR = path.join(CORPUS_DIR, 'generated');
+
+async function listMarkdown(dir, prefix = '') {
+  let entries;
+  try {
+    entries = await fs.readdir(dir);
+  } catch (err) {
+    if (err.code === 'ENOENT') return [];
+    throw err;
+  }
+  return entries.filter((f) => f.endsWith('.md')).sort().map((f) => `${prefix}${f}`);
+}
+
+/**
+ * Hand-written seed docs (data/corpus/*.md) plus the synthetic corpus
+ * (data/corpus/generated/*.md, produced by `npm run corpus:gen`).
+ */
 export async function loadCorpusDocuments() {
-  const files = (await fs.readdir(CORPUS_DIR)).filter((f) => f.endsWith('.md')).sort();
+  const files = [
+    ...(await listMarkdown(CORPUS_DIR)),
+    ...(await listMarkdown(GENERATED_DIR, 'generated/')),
+  ];
   const docs = [];
 
   for (const file of files) {
@@ -38,7 +58,7 @@ export async function loadCorpusDocuments() {
     });
 
     docs.push({
-      id: file.replace(/\.md$/, ''),
+      id: path.basename(file).replace(/\.md$/, ''),
       file,
       path: full,
       meta: parsed,

@@ -8,6 +8,9 @@ on:
 jobs:
   test:
     runs-on: ubuntu-latest
+    env:
+      # Pin "today" so date-dependent results are reproducible.
+      PRICEPILOT_AS_OF: '2026-12-04'
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -15,6 +18,7 @@ jobs:
           node-version: '20'
           cache: npm
       - run: npm ci
-      - run: npm test
+      # Tests and eval read data/index/chunks.json, so build the corpus first.
       - run: npm run ingest
+      - run: npm test
       - run: npm run eval:ci
