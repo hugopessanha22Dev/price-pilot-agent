@@ -25,6 +25,14 @@ export const appConfig = Object.freeze({
     dims: 384,
   }),
 
+  rerank: Object.freeze({
+    // none | cosine (legacy bi-encoder) | cross (cross-encoder)
+    mode: process.env.RERANK_MODE || 'cross',
+    model: process.env.RERANK_MODEL || 'Xenova/bge-reranker-base',
+    // Fused candidates sent to the reranker.
+    candidates: readPositiveInt(process.env.RERANK_CANDIDATES, 20),
+  }),
+
   limits: Object.freeze({
     maxQuestionChars: 2_000,
     maxBodyBytes: 32 * 1024,

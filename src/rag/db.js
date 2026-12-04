@@ -64,6 +64,13 @@ export async function ensureSchema(pool) {
     CREATE INDEX IF NOT EXISTS chunks_workspace_idx
       ON chunks ((meta->>'workspace_id'));
   `);
+
+  // Lexical retrieval in Postgres (replaces the in-memory BM25 when DATABASE_URL is set).
+  await pool.query(`
+    ALTER TABLE chunks ADD COLUMN IF NOT EXISTS tsv tsvector
+      GENERATED ALWAYS AS (to_tsvector('portuguese', content)) STORED;
+  `);
+  await pool.query('CREATE INDEX IF NOT EXISTS chunks_tsv_idx ON chunks USING GIN (tsv);');
 }
 
 export async function upsertCorpus(pool, { docs, chunks }) {

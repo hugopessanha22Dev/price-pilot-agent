@@ -4,21 +4,56 @@ on:
   push:
     branches: [main, master]
   pull_request:
+  workflow_dispatch:
 
 jobs:
   test:
     runs-on: ubuntu-latest
+    services:
+      db:
+        image: pgvector/pgvector:pg16
+        env:
+          POSTGRES_USER: postgres
+          POSTGRES_PASSWORD: postgres
+          POSTGRES_DB: pricepilot
+        ports:
+          - 5432:5432
+        options: >-
+          --health-cmd "pg_isready -U postgres"
+          --health-interval 5s
+          --health-timeout 5s
+          --health-retries 10
     env:
       # Pin "today" so date-dependent results are reproducible.
       PRICEPILOT_AS_OF: '2026-12-04'
+      DATABASE_URL: postgres://postgres:postgres@localhost:5432/pricepilot
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with:
-          node-version: '20'
+          node-version: '22'
           cache: npm
       - run: npm ci
+      # Free local models (Transformers.js) downloaded from the Hugging Face Hub.
+      # Restored after npm ci because the cache lives inside node_modules.
+      - uses: actions/cache@v4
+        with:
+          path: node_modules/@xenova/transformers/.cache
+          key: hf-models-${{ hashFiles('src/config.js', 'eval/ablation.js') }}
+          restore-keys: hf-models-
       # Tests and eval read data/index/chunks.json, so build the corpus first.
       - run: npm run ingest
       - run: npm test
       - run: npm run eval:ci
+      - name: Retrieval ablation (informational)
+        if: always()
+        continue-on-error: true
+        run: |
+          npm run eval:ablation -- --out ablation.md
+          cat ablation.md >> "$GITHUB_STEP_SUMMARY"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: ablation
+          path: ablation.md
+          if-no-files-found: ignore
