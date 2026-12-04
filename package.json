@@ -6,7 +6,7 @@
   "description": "PricePilot — Sales/CS assistant that finds better prices (RAG + agents, Node.js)",
   "scripts": {
     "dev": "node --watch src/api/server.js",
-    "ingest": "node src/api/ingest.js",
+    "ingest": "node scripts/gen-corpus.js && node src/api/ingest.js",
     "test": "vitest run",
     "test:watch": "vitest",
     "eval": "node eval/run.js",
@@ -19,7 +19,8 @@
     "llm:smoke": "node src/api/llm-smoke.js",
     "ask": "node src/api/ask.js",
     "agent": "node src/api/agent.js",
-    "mcp": "node src/mcp/server.js"
+    "mcp": "node src/mcp/server.js",
+    "corpus:gen": "node scripts/gen-corpus.js"
   },
   "engines": {
     "node": ">=20"

@@ -12,7 +12,8 @@ Usamos **`chunk_id`** estável no formato `doc_id::ord` (ex.: `offer-gpu-lojas::
 | Arquivo | Uso |
 |---------|-----|
 | `golden/queries.json` | Subset F1 (compat `npm run eval`) |
-| `golden/cases.json` | ≥60 casos F3 (buckets + suites retrieval/tool/safety) |
+| `golden/cases.json` | ≥60 casos F3 (buckets + suites retrieval/tool/safety), rodam com `as_of` 2026-11-10 |
+| `golden/cases.generated.json` | Gerado por `npm run corpus:gen`: retrieval (com `forbidden_ids` de preço vencido), validity, tenant e acl |
 
 ## Comandos
 
