@@ -35,6 +35,8 @@ export const CONFIGS = [
   { id: 'fts', label: 'Postgres FTS', pg: true, opts: { lexical: 'pg', vector: false, rerank: 'none' } },
   { id: 'vector', label: 'pgvector (MiniLM)', pg: true, opts: { lexical: 'none', vector: true, rerank: 'none' } },
   { id: 'fts+vector', label: 'Híbrido FTS + vetor (RRF)', pg: true, opts: { lexical: 'pg', vector: true, rerank: 'none' } },
+  { id: 'bm25+vector', label: 'Híbrido BM25 + vetor (RRF)', pg: true, opts: { lexical: 'bm25', vector: true, rerank: 'none' } },
+  { id: 'bm25+vector+msmarco', label: 'Híbrido BM25 + vetor + cross ms-marco (padrão)', pg: true, opts: { lexical: 'bm25', vector: true, rerank: 'cross', rerankModel: MS_MARCO } },
   { id: 'fts+vector+cosine', label: 'Híbrido + rerank cosseno', pg: true, opts: { lexical: 'pg', vector: true, rerank: 'cosine' } },
   { id: 'fts+vector+msmarco', label: 'Híbrido + cross ms-marco', pg: true, opts: { lexical: 'pg', vector: true, rerank: 'cross', rerankModel: MS_MARCO } },
   { id: 'fts+vector+bge', label: 'Híbrido + cross bge', pg: true, opts: { lexical: 'pg', vector: true, rerank: 'cross', rerankModel: BGE } },

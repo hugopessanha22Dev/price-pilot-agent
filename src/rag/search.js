@@ -120,7 +120,7 @@ function resolveRerankMode(rerank) {
 }
 
 /**
- * Hybrid retrieval: lexical (BM25 in memory or Postgres FTS) + pgvector,
+ * Hybrid retrieval: lexical (BM25 in memory, or Postgres FTS) + pgvector,
  * fused with RRF, then optionally reranked (cross-encoder by default).
  *
  * Filtering happens BEFORE ranking, on every retriever:
@@ -129,7 +129,7 @@ function resolveRerankMode(rerank) {
  *   (defaults to today; pass `validity: false` only for ablations).
  *
  * Options for ablations:
- * - lexical: 'auto' (pg when DATABASE_URL, else bm25) | 'bm25' | 'pg' | 'none'
+ * - lexical: 'auto' (LEXICAL_RETRIEVER, default bm25) | 'bm25' | 'pg' | 'none'
  * - vector:  'auto' (when DATABASE_URL) | true | false
  * - rerank:  true (config default) | false | 'none' | 'cosine' | 'cross'
  *
@@ -174,7 +174,7 @@ export async function hybridSearch(query, {
   const stages = [];
   const lists = [];
 
-  const lexicalMode = lexical === 'auto' ? (pool ? 'pg' : 'bm25') : lexical;
+  const lexicalMode = lexical === 'auto' ? appConfig.retrieval.lexical : lexical;
   const t0 = Date.now();
   if (lexicalMode === 'pg' && pool) {
     try {
