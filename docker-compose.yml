@@ -1,0 +1,17 @@
+name: price-pilot
+
+services:
+  db:
+    image: pgvector/pgvector:pg16
+    environment:
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: postgres
+      POSTGRES_DB: pricepilot
+    ports:
+      - "5432:5432"
+    volumes:
+      - pricepilot_pg:/var/lib/postgresql/data
+
+volumes:
+  pricepilot_pg:
+    name: projeto-ancora_pricepilot_pg

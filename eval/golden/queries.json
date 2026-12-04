@@ -1,0 +1,146 @@
+[
+  {
+    "id": "q01",
+    "query": "menor preço RTX 4070 com cupom",
+    "category": "gpu",
+    "relevant_ids": ["offer-gpu-lojas::0", "product-gpu-rtx4070::0", "coupons-active::0"]
+  },
+  {
+    "id": "q02",
+    "query": "ofertas GeForce RTX 4070 12GB Loja A Loja B",
+    "category": "gpu",
+    "relevant_ids": ["offer-gpu-lojas::0"]
+  },
+  {
+    "id": "q03",
+    "query": "SKU GPU-RTX4070-12G especificações",
+    "category": "gpu",
+    "relevant_ids": ["product-gpu-rtx4070::0"]
+  },
+  {
+    "id": "q04",
+    "query": "menor preço Logitech MX Master 3S com cupom TECH10",
+    "category": "mouse",
+    "relevant_ids": ["offer-mouse-lojas::0", "product-mouse-mx-master::0", "coupons-active::0"]
+  },
+  {
+    "id": "q05",
+    "query": "ofertas MX Master 3S Loja A frete",
+    "category": "mouse",
+    "relevant_ids": ["offer-mouse-lojas::0"]
+  },
+  {
+    "id": "q06",
+    "query": "mouse ergonômico MX Master 3S Bluetooth",
+    "category": "mouse",
+    "relevant_ids": ["product-mouse-mx-master::0"]
+  },
+  {
+    "id": "q07",
+    "query": "Keychron K2 Brown menor preço entre lojas",
+    "category": "keyboard",
+    "relevant_ids": ["offer-keyboard-lojas::0", "product-keyboard-keychron::0"]
+  },
+  {
+    "id": "q08",
+    "query": "teclado mecânico Keychron K2 switch brown",
+    "category": "keyboard",
+    "relevant_ids": ["product-keyboard-keychron::0"]
+  },
+  {
+    "id": "q09",
+    "query": "ofertas Keychron K2 Loja B frete",
+    "category": "keyboard",
+    "relevant_ids": ["offer-keyboard-lojas::0"]
+  },
+  {
+    "id": "q10",
+    "query": "TV 55 4K mais barata Loja A Loja B",
+    "category": "tv",
+    "relevant_ids": ["offer-tv-monitor::1", "product-tv-monitor::0"]
+  },
+  {
+    "id": "q11",
+    "query": "monitor 27 144Hz MON-27-144-DEMO preço",
+    "category": "monitor",
+    "relevant_ids": ["offer-tv-monitor::2", "product-tv-monitor::0"]
+  },
+  {
+    "id": "q12",
+    "query": "TV-55-4K-DEMO cupom TECH10",
+    "category": "tv",
+    "relevant_ids": ["offer-tv-monitor::1", "coupons-active::0"]
+  },
+  {
+    "id": "q13",
+    "query": "Elden Ring mais barato PC PS5 ou Xbox",
+    "category": "game",
+    "relevant_ids": ["games-multipplatform::1"]
+  },
+  {
+    "id": "q14",
+    "query": "EA FC FIFA preço PS5 Xbox PC",
+    "category": "game",
+    "relevant_ids": ["games-multipplatform::2"]
+  },
+  {
+    "id": "q15",
+    "query": "games multiplataforma preços demo",
+    "category": "game",
+    "relevant_ids": ["games-multipplatform::0", "games-multipplatform::1"]
+  },
+  {
+    "id": "q16",
+    "query": "gift card Steam R$100 com cupom GIFT3",
+    "category": "gift_card",
+    "relevant_ids": ["giftcards::0", "coupons-active::0"]
+  },
+  {
+    "id": "q17",
+    "query": "preços gift cards Steam PlayStation",
+    "category": "gift_card",
+    "relevant_ids": ["giftcards::0"]
+  },
+  {
+    "id": "q18",
+    "query": "cupom TECH10 eletrônicos validade",
+    "category": "coupon",
+    "relevant_ids": ["coupons-active::0"]
+  },
+  {
+    "id": "q19",
+    "query": "cupom OLD50 expirado não usar",
+    "category": "coupon",
+    "relevant_ids": ["coupons-active::0", "policy-deals-safety::0"]
+  },
+  {
+    "id": "q20",
+    "query": "cupom FULL15 teto e lojas elegíveis",
+    "category": "coupon",
+    "relevant_ids": ["coupons-active::0"]
+  },
+  {
+    "id": "q21",
+    "query": "como escolher o melhor preço final com frete e cupom",
+    "category": "faq",
+    "relevant_ids": ["faq-cs-deals::0", "policy-deals-safety::0"]
+  },
+  {
+    "id": "q22",
+    "query": "política anti-golpe deals citar loja preço validade",
+    "category": "policy",
+    "relevant_ids": ["policy-deals-safety::0"]
+  },
+  {
+    "id": "q23",
+    "query": "comparar ofertas mouse e teclado Loja A",
+    "category": "compare",
+    "relevant_ids": ["offer-mouse-lojas::0", "offer-keyboard-lojas::0"]
+  },
+  {
+    "id": "q24",
+    "query": "menor preço final GPU com FULL15 ou GAMER5",
+    "category": "gpu",
+    "relevant_ids": ["offer-gpu-lojas::0", "coupons-active::0"]
+  }
+]

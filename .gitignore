@@ -1,0 +1,19 @@
+node_modules/
+.env
+data/index/*.json
+!data/index/.gitkeep
+data/traces/
+!data/traces/.gitkeep
+coverage/
+.DS_Store
+*.log
+.vite/
+
+# Estado local de ferramentas de IA (logs, caches, configs pessoais)
+.claude/settings.local.json
+.claude/settings.json.graphify-bak
+.claude/learning/
+.cursor/learning/
+.kiro/learning/
+.fallow/
+graphify-out/
