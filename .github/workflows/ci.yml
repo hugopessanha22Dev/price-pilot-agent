@@ -45,9 +45,43 @@ jobs:
       - run: npm run ingest
       - run: npm test
       - run: npm run eval:ci
-      - name: Retrieval ablation (informational)
-        if: always()
-        continue-on-error: true
+
+  ablation:
+    # Informational: compares retrieval configs with real free models (~15 min).
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    services:
+      db:
+        image: pgvector/pgvector:pg16
+        env:
+          POSTGRES_USER: postgres
+          POSTGRES_PASSWORD: postgres
+          POSTGRES_DB: pricepilot
+        ports:
+          - 5432:5432
+        options: >-
+          --health-cmd "pg_isready -U postgres"
+          --health-interval 5s
+          --health-timeout 5s
+          --health-retries 10
+    env:
+      # Pin "today" so date-dependent results are reproducible.
+      PRICEPILOT_AS_OF: '2026-12-04'
+      DATABASE_URL: postgres://postgres:postgres@localhost:5432/pricepilot
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+      - run: npm ci
+      - uses: actions/cache@v4
+        with:
+          path: node_modules/@xenova/transformers/.cache
+          key: hf-models-${{ hashFiles('src/config.js', 'eval/ablation.js') }}
+          restore-keys: hf-models-
+      - run: npm run ingest
+      - name: Retrieval ablation
         run: |
           npm run eval:ablation -- --out ablation.md
           cat ablation.md >> "$GITHUB_STEP_SUMMARY"
